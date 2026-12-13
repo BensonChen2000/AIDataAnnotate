@@ -1,0 +1,12 @@
+Annotate		00:00:00.010	0.01	00:00:03.140	3.14	00:00:03.130	3.13	Pick up sponge and pen
+Annotate		00:00:03.150	3.15	00:00:04.300	4.3	00:00:01.150	1.15	Place Sponge in the box
+Annotate		00:00:04.320	4.32	00:00:06.362	6.362	00:00:02.042	2.042	Pick up Pen sponge
+Annotate		00:00:06.362	6.362	00:00:08.489	8.489	00:00:02.127	2.127	Put object back
+Annotate		00:00:08.532	8.532	00:00:10.447	10.447	00:00:01.915	1.915	put object back
+Annotate		00:00:10.449	10.449	00:00:14.390	14.39	00:00:03.941	3.941	Place object back
+Annotate		00:00:14.390	14.39	00:00:16.706	16.706	00:00:02.316	2.316	Place sponge and pen back into the box
+Annotate		00:00:16.713	16.713	00:00:20.375	20.375	00:00:03.662	3.662	pick up pen and sponge and place on table
+Annotate		00:00:20.382	20.382	00:00:23.176	23.176	00:00:02.794	2.794	place pen and sponge back to box
+Annotate		00:00:23.176	23.176	00:00:25.853	25.853	00:00:02.677	2.677	place pen and sponge back on table
+Annotate		00:00:25.853	25.853	00:00:28.941	28.941	00:00:03.088	3.088	place sponge and pen back to box
+Annotate		00:00:28.949	28.949	00:00:30.000	30.0	00:00:01.051	1.051	graph and hold pen and sponge

@@ -1,0 +1,19 @@
+Target: Collect 5 hours (300 minutes) of usable professional house-cleaning footage. Record every task with both cameras (third person is optional) at the same time. A 10-minute task counts as 10 minutes.
+
+1. Tasks: Capture at least one complete example of each task: washing dishes at a kitchen sink, wiping counters, cleaning floors, cleaning furniture, organizing supplies, and restocking supplies. Video must show the starting condition, the work, and the result. Do not interrupt during a task.
+
+2. For two-handed tasks, keep both hands visible so the viewer can tell what the left and right hands are doing. Recheck the camera after bending down or changing tasks. Ensure both hands and the object the hands are interacting is clearly visible.
+
+3. Third-person camera (optional): Mount a phone or camera on a stable tripod and set it to 1080p at 30 frames per second. Place it in front of the worker and slightly to one side, angled about 45 degrees down from horizontal. Frame the worker and the object close enough to see where the hands touch the object. Check for obstructions such as the worker’s body or the edge of the sink.
+
+4. Recording check: Keep lighting bright and steady. Have worker do a test run and verify that the video is properly recorded for each task. Check objects, hands, environment clearly visible.
+
+5. Equipment: a first person camera headset (GoPro HERO7, rent from DharNow). Optional: smart phone and tripod (ideally iPhone 15 + or equivalent rented)
+
+6. Episode boundaries and usable time. Each episode is one continuous attempt at a single task. Start with both hands empty and the work area’s initial condition visible. End with the tool or object set down, both hands empty, and the resulting condition visible.
+
+Plan each episode to finish within 10 minutes, including the time needed to put the tool down. If the task requires more time, start a new episode with both hands empty before picking up the tool again. If an episode runs over 10 minutes, it counts for a maximum of 10 usable minutes. The usual footage-quality requirements still apply.
+
+Example: If a worker mops continuously for 12 minutes and then puts the mop away, that is one episode and counts for up to 10 usable minutes. If the worker puts the mop away at 8 minutes and later picks it up to resume, count two separate episodes.
+
+Usable time: Exclude setup, breaks, idle time, severe motion blur, poor lighting, camera slips, and intervals where either camera misses the interaction. Keep pauses that are part of the task, such as checking whether a dish is clean.

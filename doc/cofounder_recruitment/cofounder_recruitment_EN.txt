@@ -1,0 +1,13 @@
+Seeking cofounders for a robotics data company
+
+I’m based in Silicon Valley and work as an AI infrastructure engineer at a large tech company. I want to provide robotics companies with annotated datasets tailored to their needs. I have partners in China and Bangladesh who can help recruit local workers and organize video capture and annotation. I can lead collection partnerships and operations in both countries and contribute to software development. I’m looking for an engineer to lead robotics data quality checks and build the software pipeline and backend, and an account manager to research the market and find prospective customers.
+
+We’re currently collecting our first sample: five hours of footage of professional house cleaners. We use head-mounted cameras to record complete tasks such as washing dishes, wiping counters, organizing supplies, and restocking. Some clips will also have a synchronized third-person view. We plan to deliver natural-language task instructions and action start and end times, plus estimated 3D hand keypoints and segmentation masks for hands and objects on selected clips.
+
+Here’s what I’d like us to work on together:
+
+- Build the collection and annotation workflow, from uploading videos and synchronizing camera views to assigning tasks, reviewing labels, and exporting data. We can start with MediaPipe to generate initial hand keypoints, ELAN to mark action intervals, and CVAT to draw segmentation masks. We’ll organize the outputs using shared video IDs and timestamps. Later, we can integrate open-source tools into our own platform for annotators.
+- Make data quality verifiable. Define clear capture and labeling criteria that field teams and annotators can apply. Show customers which clips are labeled, which fingers are occluded, and which annotations have been reviewed by a person.
+- Work directly with robotics teams. Talk with customer engineers in data, perception, and robot learning to understand what they’re training, what data they need, which formats they use, and how they decide whether a dataset is worth buying.
+
+If you’re interested in robot learning datasets, computer vision annotation tools, or data delivery, I’d like to hear from you.

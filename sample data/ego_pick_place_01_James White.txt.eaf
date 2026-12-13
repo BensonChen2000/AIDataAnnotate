@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ANNOTATION_DOCUMENT AUTHOR="" DATE="2026-12-13T14:21:12-08:00"
+    FORMAT="3.0" VERSION="3.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.mpi.nl/tools/elan/EAFv3.0.xsd">
+    <HEADER MEDIA_FILE="" TIME_UNITS="milliseconds">
+        <MEDIA_DESCRIPTOR
+            MEDIA_URL="file:///Users/benson/Projects/AIDataAnotate/sample data/ego_pick_place_01.mp4"
+            MIME_TYPE="video/mp4" RELATIVE_MEDIA_URL="./ego_pick_place_01.mp4"/>
+        <PROPERTY NAME="URN">urn:nl-mpi-tools-elan-eaf:f21e4d77-8c3a-4238-832d-a74f88bb7cda</PROPERTY>
+        <PROPERTY NAME="lastUsedAnnotationId">24</PROPERTY>
+    </HEADER>
+    <TIME_ORDER>
+        <TIME_SLOT TIME_SLOT_ID="ts1" TIME_VALUE="0"/>
+        <TIME_SLOT TIME_SLOT_ID="ts2" TIME_VALUE="15"/>
+        <TIME_SLOT TIME_SLOT_ID="ts3" TIME_VALUE="333"/>
+        <TIME_SLOT TIME_SLOT_ID="ts4" TIME_VALUE="334"/>
+        <TIME_SLOT TIME_SLOT_ID="ts5" TIME_VALUE="857"/>
+        <TIME_SLOT TIME_SLOT_ID="ts6" TIME_VALUE="5146"/>
+        <TIME_SLOT TIME_SLOT_ID="ts7" TIME_VALUE="8091"/>
+        <TIME_SLOT TIME_SLOT_ID="ts8" TIME_VALUE="8542"/>
+        <TIME_SLOT TIME_SLOT_ID="ts9" TIME_VALUE="11418"/>
+        <TIME_SLOT TIME_SLOT_ID="ts10" TIME_VALUE="11622"/>
+        <TIME_SLOT TIME_SLOT_ID="ts11" TIME_VALUE="13919"/>
+        <TIME_SLOT TIME_SLOT_ID="ts12" TIME_VALUE="14413"/>
+        <TIME_SLOT TIME_SLOT_ID="ts13" TIME_VALUE="16880"/>
+        <TIME_SLOT TIME_SLOT_ID="ts14" TIME_VALUE="17272"/>
+        <TIME_SLOT TIME_SLOT_ID="ts15" TIME_VALUE="19977"/>
+        <TIME_SLOT TIME_SLOT_ID="ts16" TIME_VALUE="20471"/>
+        <TIME_SLOT TIME_SLOT_ID="ts17" TIME_VALUE="22734"/>
+        <TIME_SLOT TIME_SLOT_ID="ts18" TIME_VALUE="23330"/>
+        <TIME_SLOT TIME_SLOT_ID="ts19" TIME_VALUE="25695"/>
+        <TIME_SLOT TIME_SLOT_ID="ts20" TIME_VALUE="25933"/>
+        <TIME_SLOT TIME_SLOT_ID="ts21" TIME_VALUE="28162"/>
+        <TIME_SLOT TIME_SLOT_ID="ts22" TIME_VALUE="28928"/>
+        <TIME_SLOT TIME_SLOT_ID="ts23" TIME_VALUE="30000"/>
+        <TIME_SLOT TIME_SLOT_ID="ts24" TIME_VALUE="30000"/>
+    </TIME_ORDER>
+    <TIER ANNOTATOR="BC" LINGUISTIC_TYPE_REF="default-lt" TIER_ID="action_instruction">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a13"
+                TIME_SLOT_REF1="ts1" TIME_SLOT_REF2="ts3">
+                <ANNOTATION_VALUE>left hand grabs pen, right hand grabs sponge</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a14"
+                TIME_SLOT_REF1="ts4" TIME_SLOT_REF2="ts5">
+                <ANNOTATION_VALUE>left hand drop pen on the deks, right hand drop sponge on the desk</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a15"
+                TIME_SLOT_REF1="ts6" TIME_SLOT_REF2="ts7">
+                <ANNOTATION_VALUE>left hand grab pen and right hand grabs sponge takes out of the box and place on desk</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a16"
+                TIME_SLOT_REF1="ts8" TIME_SLOT_REF2="ts9">
+                <ANNOTATION_VALUE>place pen and sponge inside the box</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a17"
+                TIME_SLOT_REF1="ts10" TIME_SLOT_REF2="ts11">
+                <ANNOTATION_VALUE>grab sponge and pen then  place on the desk</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a18"
+                TIME_SLOT_REF1="ts12" TIME_SLOT_REF2="ts13">
+                <ANNOTATION_VALUE>place pen and sponge in the box</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a19"
+                TIME_SLOT_REF1="ts14" TIME_SLOT_REF2="ts15">
+                <ANNOTATION_VALUE>put sponge and pen on the desk</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a20"
+                TIME_SLOT_REF1="ts16" TIME_SLOT_REF2="ts17">
+                <ANNOTATION_VALUE>place pen and sponge in the box</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a21"
+                TIME_SLOT_REF1="ts18" TIME_SLOT_REF2="ts19">
+                <ANNOTATION_VALUE>place pen and sponge on the desk</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a22"
+                TIME_SLOT_REF1="ts20" TIME_SLOT_REF2="ts21">
+                <ANNOTATION_VALUE>place pen and sponge in the box</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a23"
+                TIME_SLOT_REF1="ts22" TIME_SLOT_REF2="ts24">
+                <ANNOTATION_VALUE>grab and hold the pen and sponge from the box</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <TIER ANNOTATOR="BC" LINGUISTIC_TYPE_REF="default-lt" TIER_ID="task_instruction">
+        <ANNOTATION>
+            <ALIGNABLE_ANNOTATION ANNOTATION_ID="a24"
+                TIME_SLOT_REF1="ts2" TIME_SLOT_REF2="ts23">
+                <ANNOTATION_VALUE>repeatively placing pen and sponge in a white box, then place both of them on the table</ANNOTATION_VALUE>
+            </ALIGNABLE_ANNOTATION>
+        </ANNOTATION>
+    </TIER>
+    <LINGUISTIC_TYPE GRAPHIC_REFERENCES="false"
+        LINGUISTIC_TYPE_ID="default-lt" TIME_ALIGNABLE="true"/>
+    <CONSTRAINT
+        DESCRIPTION="Time subdivision of parent annotation's time interval, no time gaps allowed within this interval" STEREOTYPE="Time_Subdivision"/>
+    <CONSTRAINT
+        DESCRIPTION="Symbolic subdivision of a parent annotation. Annotations refering to the same parent are ordered" STEREOTYPE="Symbolic_Subdivision"/>
+    <CONSTRAINT DESCRIPTION="1-1 association with a parent annotation" STEREOTYPE="Symbolic_Association"/>
+    <CONSTRAINT
+        DESCRIPTION="Time alignable annotations within the parent annotation's time interval, gaps are allowed" STEREOTYPE="Included_In"/>
+</ANNOTATION_DOCUMENT>
